@@ -1,4 +1,3 @@
-
 {
   "version": "1.0.2",
   "download_url": "https://github.com/danzz3301/KnightInferno-update/releases/download/v1.0.1/KnightInferno-v1.0.2.zip",
@@ -6,6 +5,7 @@
   "android": {
     "version": "1.0.0",
     "version_code": 1,
-    "download_url": "https://github.com/danzz3301/KnightInferno-update/releases/download/android-v1.0.0/KnightInferno-v1.0.0.apk"
+    "download_url": "https://github.com/danzz3301/KnightInferno-update/releases/download/android-v1.0.0/KnightInferno-v1.0.0.apk",
+    "sha256": "fbb5bc662e22af0cd6b3cbb6699919a4bb5362b43e72fb23d4be7a97f2d84271"
   }
 }
